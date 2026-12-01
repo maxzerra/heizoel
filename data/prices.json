@@ -1,7 +1,7 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-01T17:36:16+01:00",
+  "zeit": "2026-12-01T17:47:50+01:00",
   "preis100": 159.39,
   "gesamt": 4781.66,
   "liter": 3000,
@@ -12,7 +12,7 @@
  },
  "verlauf": [
   {
-   "zeit": "2026-12-01T17:36:16+01:00",
+   "zeit": "2026-12-01T17:47:50+01:00",
    "preis100": 159.39,
    "gesamt": 4781.66,
    "liter": 3000
@@ -1490,5 +1490,5 @@
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": null
+ "letzte_nachricht": "2026-12-01T17:47:50+01:00"
 }
