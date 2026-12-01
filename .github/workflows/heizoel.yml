@@ -1,0 +1,49 @@
+name: Heizöl-Preis
+
+on:
+  schedule:
+    # alle 10 Minuten nachsehen, ob eine eingestellte Uhrzeit ansteht
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: "zeitplan, jetzt oder aktualisieren"
+        required: false
+        default: "zeitplan"
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: heizoel-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  preis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Abhängigkeiten installieren
+        run: pip install --quiet -r scripts/requirements.txt
+
+      - name: Heizölpreis prüfen und verschicken
+        env:
+          AKTION: ${{ inputs.aktion || 'zeitplan' }}
+          HEIZOEL_CONFIG: ${{ vars.HEIZOEL_CONFIG }}
+          HEIZOEL_PUSH: ${{ vars.HEIZOEL_PUSH }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/heizoel.py

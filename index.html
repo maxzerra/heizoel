@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Heizöl-Preis</title>
+  <meta name="description" content="Täglicher Heizölpreis mit Erinnerung">
+  <meta name="theme-color" content="#17324D">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Heizöl">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="stylesheet" href="app.css">
+  <script src="app-config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Wiederverwendbare Symbole -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5c-.3 0-.6.2-.8.4C9.5 5.3 5 11.2 5 14.9 5 18.8 8.1 22 12 22s7-3.2 7-7.1c0-3.7-4.5-9.6-6.2-12-.2-.2-.5-.4-.8-.4z" fill="currentColor"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm7.4-2.5c.1-.3.1-.7.1-1s0-.7-.1-1l2.1-1.6c.2-.2.2-.4.1-.6l-2-3.5c-.1-.2-.4-.3-.6-.2l-2.5 1c-.5-.4-1.1-.7-1.7-1l-.4-2.6c0-.2-.2-.4-.5-.4h-4c-.2 0-.4.2-.5.4l-.4 2.6c-.6.3-1.2.6-1.7 1l-2.5-1c-.2-.1-.5 0-.6.2l-2 3.5c-.1.2-.1.5.1.6L4.6 11c0 .3-.1.7-.1 1s0 .7.1 1l-2.1 1.6c-.2.2-.2.4-.1.6l2 3.5c.1.2.4.3.6.2l2.5-1c.5.4 1.1.7 1.7 1l.4 2.6c0 .2.2.4.5.4h4c.2 0 .4-.2.5-.4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.5 1c.2.1.5 0 .6-.2l2-3.5c.1-.2.1-.5-.1-.6L19.4 13z" fill="currentColor"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-1.7 1.7A1 1 0 0 0 4 19.4h16a1 1 0 0 0 .7-1.7L19 16z" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z" fill="currentColor"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-addbox" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5 2.8 19.5h18.4L12 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <span class="brand-icon"><svg><use href="#i-drop"/></svg></span>
+        <div>
+          <h1>Heizöl-Preis</h1>
+          <p id="ortZeile" class="ort">&nbsp;</p>
+        </div>
+      </div>
+      <button id="btnSettings" class="icon-btn on-dark" aria-label="Einstellungen"><svg><use href="#i-gear"/></svg></button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Preis -->
+    <section class="card price-card" id="priceCard" aria-live="polite">
+      <div class="price-head">
+        <span class="label">Günstigster Preis</span>
+        <button id="btnRefresh" class="icon-btn small needs-token" aria-label="Preis neu abrufen"><svg><use href="#i-refresh"/></svg></button>
+      </div>
+      <div id="priceBody">
+        <div class="price-main">
+          <span class="price-value skeleton" id="pPreis">000,00 €</span>
+          <span class="price-unit">je 100 Liter</span>
+        </div>
+        <div class="price-total" id="pGesamt"><span class="skeleton">Für 3.000 Liter: 0.000,00 €</span></div>
+        <div class="price-meta">
+          <span id="pTrend" class="pill hidden"></span>
+          <span id="pStand" class="stand"></span>
+        </div>
+        <p id="pHaendler" class="haendler"></p>
+      </div>
+      <div id="pProgress" class="progress hidden">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="pProgressText">Preis wird abgerufen …</span>
+      </div>
+      <p id="pFehler" class="inline-warn hidden"></p>
+    </section>
+
+    <button id="btnSendNow" class="btn primary big needs-token">
+      <svg><use href="#i-send"/></svg><span>Jetzt aufs Handy schicken</span>
+    </button>
+
+    <!-- Einrichtung (nur wenn noch kein Zugangscode gespeichert ist) -->
+    <section class="card setup hidden" id="setupCard">
+      <h2>Einmalige Einrichtung</h2>
+      <p>Bitte den <strong>Zugangscode</strong> einfügen. Er verbindet diese App mit dem automatischen Preis-Dienst. Das muss nur ein einziges Mal gemacht werden.</p>
+      <label class="field">
+        <span>Zugangscode</span>
+        <textarea id="tokenInput" rows="3" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="github_pat_…"></textarea>
+      </label>
+      <div class="row gap">
+        <button id="btnPasteToken" class="btn secondary">Einfügen</button>
+        <button id="btnSaveToken" class="btn primary grow">Speichern</button>
+      </div>
+      <p id="setupMsg" class="msg hidden"></p>
+    </section>
+
+    <!-- Erinnerung -->
+    <section class="card needs-token" id="reminderCard">
+      <div class="card-title-row">
+        <div class="card-title">
+          <span class="title-icon amber"><svg><use href="#i-bell"/></svg></span>
+          <h2>Erinnerung</h2>
+        </div>
+        <button id="swAktiv" class="switch" role="switch" aria-checked="true" aria-label="Tägliche Erinnerung ein oder aus"><span></span></button>
+      </div>
+
+      <div id="reminderBody">
+        <p class="hint" id="zeitenHinweis">Um diese Uhrzeit kommt jeden Tag der aktuelle Preis aufs Handy:</p>
+        <div class="times" id="times"></div>
+        <button id="btnAddTime" class="add-time"><svg><use href="#i-plus"/></svg><span>Weitere Uhrzeit</span></button>
+      </div>
+      <p class="off-note hidden" id="offNote">Die Erinnerung ist ausgeschaltet. Den Preis sehen Sie trotzdem hier in der App.</p>
+
+      <div id="pushBox" class="callout hidden"></div>
+    </section>
+
+    <!-- Bestellmenge -->
+    <section class="card needs-token" id="literCard">
+      <div class="card-title">
+        <span class="title-icon blue"><svg><use href="#i-drop"/></svg></span>
+        <h2>Bestellmenge</h2>
+      </div>
+      <div class="stepper">
+        <button id="btnLiterMinus" class="step-btn" aria-label="500 Liter weniger"><svg><use href="#i-minus"/></svg></button>
+        <div class="step-value"><span id="literValue">3.000</span><small>Liter</small></div>
+        <button id="btnLiterPlus" class="step-btn" aria-label="500 Liter mehr"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <div class="quick" id="literQuick" role="group" aria-label="Schnellauswahl">
+        <button data-l="1000">1.000</button><button data-l="2000">2.000</button><button data-l="3000">3.000</button><button data-l="5000">5.000</button>
+      </div>
+      <p class="hint small">Der Preis wird für genau diese Menge berechnet.</p>
+    </section>
+
+    <!-- Preisentwicklung -->
+    <section class="card" id="chartCard">
+      <div class="card-title-row">
+        <div class="card-title">
+          <span class="title-icon green"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8M15 8h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h2>Preisentwicklung</h2>
+        </div>
+      </div>
+      <div class="segmented" id="rangeSeg" role="tablist">
+        <button data-r="30" role="tab">1 Monat</button>
+        <button data-r="90" role="tab" class="active">3 Monate</button>
+        <button data-r="365" role="tab">1 Jahr</button>
+      </div>
+      <div class="chart" id="chart"><p class="hint center">Noch keine Daten</p></div>
+      <div class="chart-stats" id="chartStats"></div>
+      <p class="hint small">Deutschland-Durchschnitt in € je 100 Liter.</p>
+    </section>
+
+    <footer class="foot">
+      <p>Preise: günstigstes Angebot auf esyoil.com inkl. Lieferkosten.<br>Alle Angaben ohne Gewähr.</p>
+    </footer>
+  </main>
+
+  <!-- Einstellungen -->
+  <div class="sheet-backdrop hidden" id="settingsSheet">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="sheet-grip"></div>
+      <div class="sheet-head">
+        <h2 id="settingsTitle">Einstellungen</h2>
+        <button class="icon-btn" id="btnCloseSettings" aria-label="Schließen"><svg><use href="#i-x"/></svg></button>
+      </div>
+      <div class="field needs-token">
+        <label for="plzInput">Postleitzahl</label>
+        <div class="row gap">
+          <input id="plzInput" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="postal-code">
+          <button id="btnSavePlz" class="btn secondary">Speichern</button>
+        </div>
+      </div>
+      <div class="settings-list">
+        <button id="btnReconnect" class="list-btn needs-token"><svg><use href="#i-bell"/></svg><span>Mitteilungen neu verbinden</span></button>
+        <button id="btnChangeToken" class="list-btn"><svg><use href="#i-gear"/></svg><span>Zugangscode ändern</span></button>
+      </div>
+      <p class="hint small" id="aboutText"></p>
+    </div>
+  </div>
+
+  <!-- Anleitung: zum Home-Bildschirm hinzufügen -->
+  <div class="install hidden" id="installOverlay">
+    <div class="install-card">
+      <img src="icons/icon-192.png" alt="" class="install-icon">
+      <h2>App auf den Home-Bildschirm legen</h2>
+      <ol class="steps">
+        <li><span class="step-nr">1</span><span>Unten auf <strong>Teilen</strong> <svg class="inline"><use href="#i-share"/></svg> tippen. <em>(Falls nicht sichtbar: erst auf <svg class="inline"><use href="#i-dots"/></svg> tippen.)</em></span></li>
+        <li><span class="step-nr">2</span><span><strong>„Zum Home-Bildschirm“</strong> <svg class="inline"><use href="#i-addbox"/></svg> wählen (evtl. etwas nach unten wischen).</span></li>
+        <li><span class="step-nr">3</span><span>Oben rechts auf <strong>„Hinzufügen“</strong> tippen.</span></li>
+        <li><span class="step-nr">4</span><span>Die App dann über das neue Symbol <strong>„Heizöl“</strong> öffnen.</span></li>
+      </ol>
+      <button class="btn link" id="btnInstallLater">Erst einmal hier im Browser ansehen</button>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status"></div>
+</body>
+</html>
