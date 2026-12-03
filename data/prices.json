@@ -1,16 +1,16 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-02T15:09:09+01:00",
-  "preis100": 164.04,
-  "gesamt": 3280.83,
+  "zeit": "2026-12-03T17:35:51+01:00",
+  "preis100": 164.09,
+  "gesamt": 3281.78,
   "liter": 2000,
-  "haendler": "Energie Service",
-  "lieferung_tage": 40,
+  "haendler": "Rosa GmbH",
+  "lieferung_tage": 39,
   "angebote": 7,
   "vergleich": {
-   "diff": 3.57,
-   "datum": "2026-12-01"
+   "diff": 0.05,
+   "datum": "2026-12-02"
   }
  },
  "verlauf": [
@@ -43,16 +43,18 @@
    "preis100": 164.04,
    "gesamt": 3280.83,
    "liter": 2000
+  },
+  {
+   "zeit": "2026-12-03T17:35:51+01:00",
+   "preis100": 164.09,
+   "gesamt": 3281.78,
+   "liter": 2000
   }
  ],
  "trend": {
-  "aktualisiert": "2026-12-02",
+  "aktualisiert": "2026-12-03",
   "beschreibung": "Deutschland-Durchschnitt, € je 100 Liter (Quelle: esyoil)",
   "werte": [
-   [
-    "2025-12-02",
-    91.0
-   ],
    [
     "2025-12-03",
     89.82
@@ -1511,11 +1513,15 @@
    ],
    [
     "2026-12-02",
-    159.69
+    161.38
+   ],
+   [
+    "2026-12-03",
+    161.88
    ]
   ]
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": "2026-12-01T17:47:50+01:00"
+ "letzte_nachricht": "2026-12-03T17:35:51+01:00"
 }
