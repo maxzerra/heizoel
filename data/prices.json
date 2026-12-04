@@ -1,15 +1,15 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-04T10:01:49+01:00",
-  "preis100": 162.73,
-  "gesamt": 3254.65,
+  "zeit": "2026-12-04T18:53:42+01:00",
+  "preis100": 160.47,
+  "gesamt": 3209.43,
   "liter": 2000,
-  "haendler": "Wingenfeld Energie",
-  "lieferung_tage": 39,
+  "haendler": "Energie Service",
+  "lieferung_tage": 40,
   "angebote": 7,
   "vergleich": {
-   "diff": -1.36,
+   "diff": -3.62,
    "datum": "2026-12-03"
   }
  },
@@ -54,6 +54,12 @@
    "zeit": "2026-12-04T10:01:49+01:00",
    "preis100": 162.73,
    "gesamt": 3254.65,
+   "liter": 2000
+  },
+  {
+   "zeit": "2026-12-04T18:53:42+01:00",
+   "preis100": 160.47,
+   "gesamt": 3209.43,
    "liter": 2000
   }
  ],
@@ -1529,5 +1535,5 @@
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": "2026-12-04T10:01:49+01:00"
+ "letzte_nachricht": "2026-12-04T18:53:42+01:00"
 }
