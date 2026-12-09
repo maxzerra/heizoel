@@ -1,16 +1,16 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-09T12:49:58+01:00",
-  "preis100": 163.98,
-  "gesamt": 1639.82,
-  "liter": 1000,
-  "haendler": "ZG Raiffeisen Energie",
-  "lieferung_tage": 45,
+  "zeit": "2026-12-09T19:26:57+01:00",
+  "preis100": 162.64,
+  "gesamt": 2439.56,
+  "liter": 1500,
+  "haendler": "Energie Service",
+  "lieferung_tage": 40,
   "angebote": 7,
   "vergleich": {
-   "diff": -0.24,
-   "datum": "2026-12-08"
+   "diff": 1.19,
+   "datum": "2026-12-06"
   }
  },
  "verlauf": [
@@ -103,6 +103,12 @@
    "preis100": 163.98,
    "gesamt": 1639.82,
    "liter": 1000
+  },
+  {
+   "zeit": "2026-12-09T19:26:57+01:00",
+   "preis100": 162.64,
+   "gesamt": 2439.56,
+   "liter": 1500
   }
  ],
  "trend": {
