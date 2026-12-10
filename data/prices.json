@@ -1,16 +1,16 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-09T19:26:57+01:00",
-  "preis100": 162.64,
-  "gesamt": 2439.56,
+  "zeit": "2026-12-10T17:45:20+01:00",
+  "preis100": 159.07,
+  "gesamt": 2386.01,
   "liter": 1500,
   "haendler": "Energie Service",
   "lieferung_tage": 40,
   "angebote": 7,
   "vergleich": {
-   "diff": 1.19,
-   "datum": "2026-12-06"
+   "diff": -3.57,
+   "datum": "2026-12-09"
   }
  },
  "verlauf": [
@@ -108,6 +108,12 @@
    "zeit": "2026-12-09T19:26:57+01:00",
    "preis100": 162.64,
    "gesamt": 2439.56,
+   "liter": 1500
+  },
+  {
+   "zeit": "2026-12-10T17:45:20+01:00",
+   "preis100": 159.07,
+   "gesamt": 2386.01,
    "liter": 1500
   }
  ],
@@ -1583,5 +1589,5 @@
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": "2026-12-05T18:32:14+01:00"
+ "letzte_nachricht": "2026-12-10T17:45:20+01:00"
 }
