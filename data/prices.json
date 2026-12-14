@@ -1,16 +1,16 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-13T07:26:10+01:00",
-  "preis100": 159.46,
-  "gesamt": 1594.6,
+  "zeit": "2026-12-14T11:00:26+01:00",
+  "preis100": 160.41,
+  "gesamt": 1604.12,
   "liter": 1000,
-  "haendler": "Energie Service",
-  "lieferung_tage": 40,
+  "haendler": "ZG Raiffeisen Energie",
+  "lieferung_tage": 45,
   "angebote": 7,
   "vergleich": {
-   "diff": 0.0,
-   "datum": "2026-12-12"
+   "diff": 0.95,
+   "datum": "2026-12-13"
   }
  },
  "verlauf": [
@@ -145,16 +145,18 @@
    "preis100": 159.46,
    "gesamt": 1594.6,
    "liter": 1000
+  },
+  {
+   "zeit": "2026-12-14T11:00:26+01:00",
+   "preis100": 160.41,
+   "gesamt": 1604.12,
+   "liter": 1000
   }
  ],
  "trend": {
-  "aktualisiert": "2026-12-13",
+  "aktualisiert": "2026-12-14",
   "beschreibung": "Deutschland-Durchschnitt, € je 100 Liter (Quelle: esyoil)",
   "werte": [
-   [
-    "2025-12-13",
-    89.45
-   ],
    [
     "2025-12-14",
     89.5
@@ -1613,11 +1615,15 @@
    ],
    [
     "2026-12-13",
-    153.29
+    153.27
+   ],
+   [
+    "2026-12-14",
+    154.03
    ]
   ]
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": "2026-12-12T17:07:11+01:00"
+ "letzte_nachricht": "2026-12-14T11:00:26+01:00"
 }
