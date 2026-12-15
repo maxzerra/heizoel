@@ -1,7 +1,7 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-14T11:00:26+01:00",
+  "zeit": "2026-12-15T08:34:04+01:00",
   "preis100": 160.41,
   "gesamt": 1604.12,
   "liter": 1000,
@@ -9,8 +9,8 @@
   "lieferung_tage": 45,
   "angebote": 7,
   "vergleich": {
-   "diff": 0.95,
-   "datum": "2026-12-13"
+   "diff": 0.0,
+   "datum": "2026-12-14"
   }
  },
  "verlauf": [
@@ -151,16 +151,18 @@
    "preis100": 160.41,
    "gesamt": 1604.12,
    "liter": 1000
+  },
+  {
+   "zeit": "2026-12-15T08:34:04+01:00",
+   "preis100": 160.41,
+   "gesamt": 1604.12,
+   "liter": 1000
   }
  ],
  "trend": {
-  "aktualisiert": "2026-12-14",
+  "aktualisiert": "2026-12-15",
   "beschreibung": "Deutschland-Durchschnitt, € je 100 Liter (Quelle: esyoil)",
   "werte": [
-   [
-    "2025-12-14",
-    89.5
-   ],
    [
     "2025-12-15",
     88.88
@@ -1619,7 +1621,11 @@
    ],
    [
     "2026-12-14",
-    154.03
+    153.61
+   ],
+   [
+    "2026-12-15",
+    153.93
    ]
   ]
  },
