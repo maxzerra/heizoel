@@ -1,7 +1,7 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-17T21:03:45+01:00",
+  "zeit": "2026-12-18T10:00:00+01:00",
   "preis100": 161.6,
   "gesamt": 1616.02,
   "liter": 1000,
@@ -9,8 +9,8 @@
   "lieferung_tage": 45,
   "angebote": 7,
   "vergleich": {
-   "diff": 1.19,
-   "datum": "2026-12-16"
+   "diff": 0.0,
+   "datum": "2026-12-17"
   }
  },
  "verlauf": [
@@ -178,6 +178,12 @@
   },
   {
    "zeit": "2026-12-17T21:03:45+01:00",
+   "preis100": 161.6,
+   "gesamt": 1616.02,
+   "liter": 1000
+  },
+  {
+   "zeit": "2026-12-18T10:00:00+01:00",
    "preis100": 161.6,
    "gesamt": 1616.02,
    "liter": 1000
@@ -1655,5 +1661,5 @@
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": "2026-12-17T10:00:00+01:00"
+ "letzte_nachricht": "2026-12-18T10:00:00+01:00"
 }
