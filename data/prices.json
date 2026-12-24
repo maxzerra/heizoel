@@ -1,15 +1,15 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-24T08:37:55+01:00",
-  "preis100": 161.13,
-  "gesamt": 1611.26,
+  "zeit": "2026-12-24T16:07:39+01:00",
+  "preis100": 160.63,
+  "gesamt": 1606.26,
   "liter": 1000,
-  "haendler": "Steil Energie GmbH",
-  "lieferung_tage": 25,
+  "haendler": "Rosa GmbH",
+  "lieferung_tage": 39,
   "angebote": 7,
   "vergleich": {
-   "diff": 0.0,
+   "diff": -0.5,
    "datum": "2026-12-23"
   }
  },
@@ -288,6 +288,12 @@
    "zeit": "2026-12-24T08:37:55+01:00",
    "preis100": 161.13,
    "gesamt": 1611.26,
+   "liter": 1000
+  },
+  {
+   "zeit": "2026-12-24T16:07:39+01:00",
+   "preis100": 160.63,
+   "gesamt": 1606.26,
    "liter": 1000
   }
  ],
