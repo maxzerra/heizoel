@@ -1,16 +1,16 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-24T21:39:02+01:00",
-  "preis100": 160.63,
-  "gesamt": 1606.26,
+  "zeit": "2026-12-25T08:11:33+01:00",
+  "preis100": 158.37,
+  "gesamt": 1583.65,
   "liter": 1000,
   "haendler": "Rosa GmbH",
   "lieferung_tage": 39,
   "angebote": 7,
   "vergleich": {
-   "diff": -0.5,
-   "datum": "2026-12-23"
+   "diff": -2.26,
+   "datum": "2026-12-24"
   }
  },
  "verlauf": [
@@ -300,6 +300,12 @@
    "zeit": "2026-12-24T21:39:02+01:00",
    "preis100": 160.63,
    "gesamt": 1606.26,
+   "liter": 1000
+  },
+  {
+   "zeit": "2026-12-25T08:11:33+01:00",
+   "preis100": 158.37,
+   "gesamt": 1583.65,
    "liter": 1000
   }
  ],
