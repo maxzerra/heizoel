@@ -1,15 +1,15 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2026-12-26T07:22:11+01:00",
-  "preis100": 157.53,
-  "gesamt": 1575.32,
+  "zeit": "2026-12-26T14:35:44+01:00",
+  "preis100": 156.84,
+  "gesamt": 1568.42,
   "liter": 1000,
-  "haendler": "Rosa GmbH",
-  "lieferung_tage": 39,
+  "haendler": "ZG Raiffeisen Energie",
+  "lieferung_tage": 50,
   "angebote": 7,
   "vergleich": {
-   "diff": 0.0,
+   "diff": -0.69,
    "datum": "2026-12-25"
   }
  },
@@ -324,6 +324,12 @@
    "zeit": "2026-12-26T07:22:11+01:00",
    "preis100": 157.53,
    "gesamt": 1575.32,
+   "liter": 1000
+  },
+  {
+   "zeit": "2026-12-26T14:35:44+01:00",
+   "preis100": 156.84,
+   "gesamt": 1568.42,
    "liter": 1000
   }
  ],
