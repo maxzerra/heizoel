@@ -388,13 +388,9 @@
   }
  ],
  "trend": {
-  "aktualisiert": "2026-12-30",
+  "aktualisiert": "2026-12-31",
   "beschreibung": "Deutschland-Durchschnitt, € je 100 Liter (Quelle: esyoil)",
   "werte": [
-   [
-    "2025-12-30",
-    89.81
-   ],
    [
     "2025-12-31",
     89.67
@@ -1853,7 +1849,11 @@
    ],
    [
     "2026-12-30",
-    152.39
+    150.74
+   ],
+   [
+    "2026-12-31",
+    150.74
    ]
   ]
  },
