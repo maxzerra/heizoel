@@ -1,16 +1,16 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2027-01-01T21:36:34+01:00",
-  "preis100": 153.87,
-  "gesamt": 1538.67,
+  "zeit": "2027-01-02T09:33:57+01:00",
+  "preis100": 155.77,
+  "gesamt": 1557.71,
   "liter": 1000,
-  "haendler": "ZG Raiffeisen Energie",
-  "lieferung_tage": 53,
-  "angebote": 7,
+  "haendler": "Steil Energie GmbH",
+  "lieferung_tage": 25,
+  "angebote": 4,
   "vergleich": {
-   "diff": 1.79,
-   "datum": "2026-12-31"
+   "diff": 1.9,
+   "datum": "2027-01-01"
   }
  },
  "verlauf": [
@@ -408,6 +408,12 @@
    "zeit": "2027-01-01T21:36:34+01:00",
    "preis100": 153.87,
    "gesamt": 1538.67,
+   "liter": 1000
+  },
+  {
+   "zeit": "2027-01-02T09:33:57+01:00",
+   "preis100": 155.77,
+   "gesamt": 1557.71,
    "liter": 1000
   }
  ],
