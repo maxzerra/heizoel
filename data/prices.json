@@ -1,15 +1,15 @@
 {
  "version": 1,
  "aktuell": {
-  "zeit": "2027-01-02T09:33:57+01:00",
-  "preis100": 155.77,
-  "gesamt": 1557.71,
+  "zeit": "2027-01-02T17:00:00+01:00",
+  "preis100": 171.36,
+  "gesamt": 1713.6,
   "liter": 1000,
-  "haendler": "Steil Energie GmbH",
-  "lieferung_tage": 25,
-  "angebote": 4,
+  "haendler": "Energie Service",
+  "lieferung_tage": 40,
+  "angebote": 5,
   "vergleich": {
-   "diff": 1.9,
+   "diff": 17.49,
    "datum": "2027-01-01"
   }
  },
@@ -414,6 +414,12 @@
    "zeit": "2027-01-02T09:33:57+01:00",
    "preis100": 155.77,
    "gesamt": 1557.71,
+   "liter": 1000
+  },
+  {
+   "zeit": "2027-01-02T17:00:00+01:00",
+   "preis100": 171.36,
+   "gesamt": 1713.6,
    "liter": 1000
   }
  ],
@@ -1889,5 +1895,5 @@
  },
  "preis_fehler": null,
  "push_fehler": null,
- "letzte_nachricht": "2026-12-31T11:35:07+01:00"
+ "letzte_nachricht": "2027-01-02T17:00:00+01:00"
 }
